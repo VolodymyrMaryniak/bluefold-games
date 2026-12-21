@@ -42,6 +42,24 @@ Links between pages are relative, except in `404.html`, which Pages serves at an
 
 When a policy changes, change its effective date, and make the change before the game version it describes ships.
 
+## Keep every page true to the game
+
+The pages describe what each game really does, so they must change whenever the game does. In the same piece of work
+as the game change (before the version ships), update the pages in both languages when a game:
+
+- sends anything off the device: network requests, analytics, crash reporting, ads, accounts, cloud saves,
+  leaderboards, or a new third-party SDK or Capacitor plugin that does;
+- stores something new on the device, or stops storing something the policy names;
+- asks for a new permission (notifications, camera, microphone, photos, location, tracking);
+- adds in-app purchases or a new store, such as Google Play (the policy names only the App Store today);
+- changes anything the support page's FAQ describes: saves, settings, sound and music, languages, the contact.
+
+What else moves with it:
+- the policy's effective date, whenever the policy text changes;
+- the game's iOS privacy manifest (`ios/App/App/PrivacyInfo.xcprivacy`);
+- the store's privacy answers: App Privacy in App Store Connect and, once there's an Android release, Data safety in
+  Google Play Console. Only the owner can change those, so tell the owner exactly what to change.
+
 ## Contact
 
 The studio's contact address doesn't exist yet. Once it does, add it to every game's support page (the `Contact`
