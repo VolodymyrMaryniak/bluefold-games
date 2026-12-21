@@ -1,0 +1,205 @@
+/*
+ * The studio site's only stylesheet. The colours are Seven-Ten's linocut palette (src/art/palette.ts in that repo):
+ * the dark backdrop around a sheet of warm paper, ink for the text, lamplight orange for accents.
+ * No web fonts, no scripts: system fonts only, so a page is one HTML file and this stylesheet.
+ */
+:root {
+  --backdrop: #1b1916;
+  --paper: #efe3c6;
+  --paper-light: #f7efdc;
+  --paper-shade: #d9c6a0;
+  --ink: #2a2530;
+  --muted: #475b6b;
+  --lamp: #dd7d34;
+  --lamp-light: #f2c590;
+  --serif: Georgia, 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Times New Roman', serif;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--backdrop);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: max(16px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right))
+    max(24px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+.top,
+main,
+.foot {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 4px 4px 14px;
+  color: var(--paper-light);
+}
+
+.top a {
+  color: var(--paper-light);
+}
+
+.studio {
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.lang {
+  display: flex;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9375rem;
+}
+
+.lang a {
+  display: inline-block;
+  min-height: 44px;
+  padding: 10px 10px;
+  color: var(--paper-shade);
+  text-decoration: none;
+}
+
+.lang a[aria-current='page'] {
+  color: var(--paper-light);
+  text-decoration: underline;
+  text-decoration-color: var(--lamp);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.3em;
+}
+
+main {
+  padding: 24px 20px 28px;
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 5px;
+  box-shadow: 3px 3px 0 var(--lamp);
+}
+
+@media (min-width: 40em) {
+  main {
+    padding: 36px 44px 40px;
+  }
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 2rem;
+}
+
+h2 {
+  margin: 30px 0 8px;
+  font-size: 1.3125rem;
+}
+
+h3 {
+  margin: 20px 0 4px;
+  font-size: 1.0625rem;
+}
+
+p,
+ul {
+  margin: 0 0 12px;
+}
+
+.kicker {
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  letter-spacing: 0.04em;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.lead {
+  font-size: 1.125rem;
+}
+
+.note {
+  padding: 12px 14px;
+  background: var(--paper-light);
+  border-left: 4px solid var(--lamp);
+}
+
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--lamp);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-color: var(--ink);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--lamp);
+  outline-offset: 2px;
+}
+
+.top a:focus-visible {
+  outline-color: var(--lamp-light);
+}
+
+.game {
+  margin: 20px 0 0;
+  padding: 16px 0 0;
+  border-top: 1px solid var(--paper-shade);
+}
+
+.game h2 {
+  margin-top: 0;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.links a {
+  display: inline-block;
+  padding: 8px 0;
+}
+
+.foot {
+  padding: 16px 4px 0;
+  color: var(--paper-shade);
+  font-size: 0.875rem;
+}
