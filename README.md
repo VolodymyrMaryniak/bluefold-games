@@ -62,6 +62,7 @@ What else moves with it:
 
 ## Contact
 
-The studio's contact address doesn't exist yet. Once it does, add it to every game's support page (the `Contact`
-section, marked with a comment) and to the game's contact constant in its `src/data`. Never put a personal address
-here: everything in this repo is public, including the commit history.
+The studio's contact address is **gamesbluefold@gmail.com**. It's in the `Contact` section of every game's support
+page and privacy policy, and in the game's contact constant in its `src/data` (Seven-Ten: `CONTACT_EMAIL` in
+`src/data/links.ts`), which About shows. If it ever changes, change it in all of those at once. Never put a personal
+address here: everything in this repo is public, including the commit history.
